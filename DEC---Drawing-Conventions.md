@@ -9,9 +9,9 @@ E - CS - M8139 - 0 - 1
 E: Represents the Original Drawing Size
 
 CS: Represents the drawing type. The most common for this project are:
- *CS - Circuit Schematic
- *BS - Block Schematic
- *DD - Drawing Directory
+*CS - Circuit Schematic
+*BS - Block Schematic
+*DD - Drawing Directory
 
 M8139: Represents the Module type, equipment type, or a 7-digit DEC part number
 
