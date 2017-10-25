@@ -11,6 +11,7 @@ CS: Represents the drawing type. The most common for this project are:
 * CS - Circuit Schematic
 * BS - Block Schematic
 * DD - Drawing Directory  
+
 M8139: Represents the Module type, equipment type, or a 7-digit DEC part number  
 0: Represents the series  
 1: Represents the manufacturing variation  
