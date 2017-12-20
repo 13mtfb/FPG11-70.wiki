@@ -18,4 +18,6 @@ M8138 - SSR (System Status Reg)
 
 M8139 - TIG (Timing Generator)
 
+M8140 - SCC (Sys Desc & CNSL Cables)
+
 M8144 - DTM (Data Memory)
