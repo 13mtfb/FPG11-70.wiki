@@ -14,6 +14,8 @@ M8135 - TMC (Trap & Misc CNTL)
 
 M8136 - UBC (UNIBUS & Console CNTL)
 
+M8137 - SAP (System Address Path)
+
 M8138 - SSR (System Status Reg)
 
 M8139 - TIG (Timing Generator)
