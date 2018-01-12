@@ -20,4 +20,6 @@ M8139 - TIG (Timing Generator)
 
 M8140 - SCC (Sys Desc & CNSL Cables)
 
+M8141 - MAP (UNIBUS Map)
+
 M8144 - DTM (Data Memory)
