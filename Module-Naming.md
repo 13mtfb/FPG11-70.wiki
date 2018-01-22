@@ -24,4 +24,6 @@ M8140 - SCC (Sys Desc & CNSL Cables)
 
 M8141 - MAP (UNIBUS Map)
 
+M8143 - ADM (Address Memory)
+
 M8144 - DTM (Data Memory)
