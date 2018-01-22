@@ -29,3 +29,5 @@ M8142 - CCB (Cache Control)
 M8143 - ADM (Address Memory)
 
 M8144 - DTM (Data Memory)
+
+M8145 - CDP (Cache Data Path)
